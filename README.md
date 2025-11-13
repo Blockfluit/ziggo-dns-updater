@@ -1,0 +1,1 @@
+# ziggo-dns-updater
